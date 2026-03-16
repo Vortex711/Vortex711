@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Chinmay 👋
 
-<!--
-**Vortex711/Vortex711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer interested in backend systems and full-stack development.
 
-Here are some ideas to get you started:
+Tech
+ASP.NET Core
+Node.js / Express
+React
+SQL Server / MongoDB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects
+Chess Rating Service
+SecureDocs Workflow API
+Connect App
+Football Career Mode Companion (in progress)
